@@ -30,13 +30,14 @@ export default function App() {
                             shadowColor: '#3A506B',
                             shadowOpacity: 0.1,
                             shadowRadius: 10,
-                            height: 60,
-                            paddingBottom: 8,
-                            paddingTop: 8,
+                            height: 70, // Artırıldı (önceki: 60)
+                            paddingBottom: 12, // Artırıldı (önceki: 8)
+                            paddingTop: 10, // Artırıldı (önceki: 8)
                         },
                         tabBarLabelStyle: {
-                            fontSize: 12,
+                            fontSize: 13, // Artırıldı (önceki: 12)
                             fontWeight: '600',
+                            marginTop: 2,
                         },
                         tabBarIcon: ({ focused }) => {
                             let icon;
@@ -44,7 +45,7 @@ export default function App() {
                             else if (route.name === 'Beslenme') icon = '🍼';
                             else if (route.name === 'Ruh Hali') icon = '🧠';
                             else if (route.name === 'Günlük') icon = '📝';
-                            return <Text style={{ fontSize: 20, opacity: focused ? 1 : 0.5 }}>{icon}</Text>;
+                            return <Text style={{ fontSize: 24, opacity: focused ? 1 : 0.5 }}>{icon}</Text>; // İkon boyutu artırıldı (önceki: 20)
                         }
                     })}
                 >
