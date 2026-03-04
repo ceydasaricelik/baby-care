@@ -61,9 +61,9 @@ export default function FeedingForm() {
                 step={1}
                 value={duration}
                 onValueChange={setDuration}
-                minimumTrackTintColor="#6E9277"
-                maximumTrackTintColor="#8FAF9B"
-                thumbTintColor="#6E9277"
+                minimumTrackTintColor="#8AB6D6"
+                maximumTrackTintColor="#5D93B4"
+                thumbTintColor="#8AB6D6"
             />
 
             <Text style={styles.label}>Miktar: {Math.floor(amount)} ml (Sadece Biberon/Mama)</Text>
@@ -74,14 +74,14 @@ export default function FeedingForm() {
                 step={10}
                 value={amount}
                 onValueChange={setAmount}
-                minimumTrackTintColor="#6E9277"
-                maximumTrackTintColor="#8FAF9B"
-                thumbTintColor="#6E9277"
+                minimumTrackTintColor="#8AB6D6"
+                maximumTrackTintColor="#5D93B4"
+                thumbTintColor="#8AB6D6"
             />
 
             <TouchableOpacity style={styles.saveButton} onPress={handleSave} disabled={loading}>
                 {loading ? (
-                    <ActivityIndicator color="#FFF" />
+                    <ActivityIndicator color="#F4F8FB" />
                 ) : (
                     <Text style={styles.saveButtonText}>Kaydet</Text>
                 )}
@@ -92,17 +92,17 @@ export default function FeedingForm() {
 
 const styles = StyleSheet.create({
     container: {
-        backgroundColor: '#FFF',
+        backgroundColor: '#E3EDF4',
         padding: 16,
         borderRadius: 16,
-        shadowColor: '#000',
-        shadowOpacity: 0.05,
+        shadowColor: '#3A506B',
+        shadowOpacity: 0.1,
         shadowRadius: 10,
         elevation: 2,
     },
     label: {
         fontSize: 16,
-        color: '#2E2E2E',
+        color: '#3A506B',
         marginBottom: 8,
         fontWeight: '600',
     },
@@ -114,20 +114,21 @@ const styles = StyleSheet.create({
     typeButton: {
         flex: 1,
         paddingVertical: 12,
-        backgroundColor: '#F5F7F4',
+        backgroundColor: '#F4F8FB',
         borderRadius: 16,
         marginHorizontal: 4,
         alignItems: 'center',
     },
     typeButtonActive: {
-        backgroundColor: '#8FAF9B',
+        backgroundColor: '#5D93B4',
     },
     typeButtonText: {
-        color: '#2E2E2E',
+        color: '#3A506B',
         fontWeight: '500',
     },
     typeButtonTextActive: {
-        color: '#FFF',
+        color: '#F4F8FB',
+        fontWeight: '700',
     },
     slider: {
         width: '100%',
@@ -135,15 +136,15 @@ const styles = StyleSheet.create({
         marginBottom: 16,
     },
     saveButton: {
-        backgroundColor: '#6E9277',
+        backgroundColor: '#8AB6D6',
         paddingVertical: 14,
         borderRadius: 16,
         alignItems: 'center',
         marginTop: 8,
     },
     saveButtonText: {
-        color: '#FFF',
+        color: '#F4F8FB',
         fontSize: 16,
-        fontWeight: '600',
+        fontWeight: '700',
     },
 });

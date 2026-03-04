@@ -9,6 +9,7 @@ import { AppProvider } from './context/AppContext';
 import DashboardScreen from './screens/DashboardScreen';
 import FeedingScreen from './screens/FeedingScreen';
 import MoodScreen from './screens/MoodScreen';
+import JournalScreen from './screens/JournalScreen';
 
 const Tab = createBottomTabNavigator();
 
@@ -20,13 +21,13 @@ export default function App() {
                 <Tab.Navigator
                     screenOptions={({ route }) => ({
                         headerShown: false,
-                        tabBarActiveTintColor: '#6E9277',
-                        tabBarInactiveTintColor: '#8FAF9B',
+                        tabBarActiveTintColor: '#5D93B4',
+                        tabBarInactiveTintColor: '#8AB6D6',
                         tabBarStyle: {
-                            backgroundColor: '#FFF',
+                            backgroundColor: '#E3EDF4',
                             borderTopWidth: 0,
                             elevation: 10,
-                            shadowColor: '#000',
+                            shadowColor: '#3A506B',
                             shadowOpacity: 0.1,
                             shadowRadius: 10,
                             height: 60,
@@ -40,15 +41,17 @@ export default function App() {
                         tabBarIcon: ({ focused }) => {
                             let icon;
                             if (route.name === 'Dashboard') icon = '🏠';
-                            else if (route.name === 'Feeding Tracker') icon = '🍼';
-                            else if (route.name === 'Mood & Journal') icon = '📝';
+                            else if (route.name === 'Beslenme') icon = '🍼';
+                            else if (route.name === 'Ruh Hali') icon = '🧠';
+                            else if (route.name === 'Günlük') icon = '📝';
                             return <Text style={{ fontSize: 20, opacity: focused ? 1 : 0.5 }}>{icon}</Text>;
                         }
                     })}
                 >
                     <Tab.Screen name="Dashboard" component={DashboardScreen} />
-                    <Tab.Screen name="Feeding Tracker" component={FeedingScreen} />
-                    <Tab.Screen name="Mood & Journal" component={MoodScreen} />
+                    <Tab.Screen name="Beslenme" component={FeedingScreen} />
+                    <Tab.Screen name="Ruh Hali" component={MoodScreen} />
+                    <Tab.Screen name="Günlük" component={JournalScreen} />
                 </Tab.Navigator>
             </NavigationContainer>
         </AppProvider>

@@ -20,9 +20,9 @@ export default function PanasSlider({ title, scopeKey }) {
                 step={1}
                 value={value}
                 onValueChange={(val) => updatePanasScores(scopeKey, val)}
-                minimumTrackTintColor="#6E9277"
-                maximumTrackTintColor="#8FAF9B"
-                thumbTintColor="#6E9277"
+                minimumTrackTintColor="#8AB6D6"
+                maximumTrackTintColor="#5D93B4"
+                thumbTintColor="#8AB6D6"
             />
         </View>
     );
@@ -30,26 +30,26 @@ export default function PanasSlider({ title, scopeKey }) {
 
 const styles = StyleSheet.create({
     container: {
-        backgroundColor: '#FFF',
+        backgroundColor: '#E3EDF4',
         padding: 16,
         borderRadius: 16,
         marginBottom: 16,
-        shadowColor: '#000',
-        shadowOpacity: 0.05,
+        shadowColor: '#3A506B',
+        shadowOpacity: 0.1,
         shadowRadius: 10,
         elevation: 2,
     },
     title: {
         fontSize: 16,
-        color: '#2E2E2E',
-        fontWeight: '600',
+        color: '#3A506B',
+        fontWeight: '700',
         marginBottom: 4,
     },
     valueText: {
         fontSize: 14,
-        color: '#6E9277',
+        color: '#5D93B4',
         marginBottom: 8,
-        fontWeight: '500',
+        fontWeight: '700',
     },
     slider: {
         width: '100%',

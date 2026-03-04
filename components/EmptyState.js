@@ -17,14 +17,10 @@ const styles = StyleSheet.create({
     container: {
         padding: 16,
         borderRadius: 16,
-        backgroundColor: '#E8EFEA',
+        backgroundColor: '#F4F8FB',
         alignItems: 'center',
         justifyContent: 'center',
         marginVertical: 16,
-        shadowColor: '#000',
-        shadowOpacity: 0.05,
-        shadowRadius: 10,
-        elevation: 2,
     },
     icon: {
         fontSize: 48,
@@ -32,19 +28,19 @@ const styles = StyleSheet.create({
     },
     text: {
         fontSize: 16,
-        color: '#2E2E2E',
+        color: '#3A506B',
         marginBottom: 16,
         fontWeight: '500',
     },
     button: {
-        backgroundColor: '#6E9277',
+        backgroundColor: '#8AB6D6',
         paddingVertical: 12,
         paddingHorizontal: 24,
         borderRadius: 16,
     },
     buttonText: {
-        color: '#FFF',
-        fontWeight: '600',
+        color: '#F4F8FB',
+        fontWeight: '700',
         fontSize: 14,
     },
 });

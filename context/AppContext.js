@@ -12,6 +12,7 @@ export const AppProvider = ({ children }) => {
         mutsuz: 0,
     });
     const [journalText, setJournalText] = useState("");
+    const [waterCount, setWaterCount] = useState(0);
 
     const addFeedingRecord = (record) => {
         setFeedingRecords(prev => [record, ...prev]);
@@ -29,6 +30,10 @@ export const AppProvider = ({ children }) => {
         setJournalText(text);
     };
 
+    const incrementWater = () => {
+        setWaterCount(prev => prev + 1);
+    };
+
     return (
         <AppContext.Provider
             value={{
@@ -36,10 +41,12 @@ export const AppProvider = ({ children }) => {
                 moodRecord,
                 panasScores,
                 journalText,
+                waterCount,
                 addFeedingRecord,
                 updateMoodRecord,
                 updatePanasScores,
                 updateJournalText,
+                incrementWater,
             }}
         >
             {children}

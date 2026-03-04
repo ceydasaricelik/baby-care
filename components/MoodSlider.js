@@ -19,11 +19,11 @@ export default function MoodSlider() {
                 minimumValue={0}
                 maximumValue={4}
                 step={1}
-                value={moodRecord || 2}
+                value={moodRecord !== null ? moodRecord : 2}
                 onValueChange={updateMoodRecord}
-                minimumTrackTintColor="#6E9277"
-                maximumTrackTintColor="#8FAF9B"
-                thumbTintColor="#6E9277"
+                minimumTrackTintColor="#8AB6D6"
+                maximumTrackTintColor="#5D93B4"
+                thumbTintColor="#8AB6D6"
             />
             <View style={styles.emojiRow}>
                 {emojis.map((emoji, idx) => (
@@ -36,20 +36,20 @@ export default function MoodSlider() {
 
 const styles = StyleSheet.create({
     container: {
-        backgroundColor: '#FFF',
+        backgroundColor: '#E3EDF4',
         padding: 16,
         borderRadius: 16,
         marginBottom: 16,
-        shadowColor: '#000',
-        shadowOpacity: 0.05,
+        shadowColor: '#3A506B',
+        shadowOpacity: 0.1,
         shadowRadius: 10,
         elevation: 2,
         alignItems: 'center',
     },
     label: {
         fontSize: 16,
-        color: '#2E2E2E',
-        fontWeight: '600',
+        color: '#3A506B',
+        fontWeight: '700',
         marginBottom: 16,
         alignSelf: 'flex-start',
     },
