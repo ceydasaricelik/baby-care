@@ -7,6 +7,12 @@
 Yeni anneler için özel olarak tasarlanmış, bebek bakım süreçlerini ve anne psikolojisini tek bir merkezden takip etmeyi sağlayan minimalist ve huzur veren bir mobil uygulama.
 
 ---
+## 🎥 Uygulama Tanıtım Videosu
+
+Uygulamanın arayüzünü, empati motorunu ve genel kullanımını detaylı olarak görmek için aşağıdaki bağlantıya tıklayarak kısa tanıtım videomuzu izleyebilirsiniz:
+
+👉 **[BabyCare & Mood Tracker - YouTube Shorts Tanıtımını İzle](https://www.youtube.com/shorts/eofkXKFlIZk)**
+---
 
 ## 📖 Proje Hakkında
 
@@ -97,5 +103,7 @@ eas build -p android --profile preview
 Bu komut, uygulamanızı derleyecek ve tamamlandığında size APK dosyasını indirebileceğiniz bir bağlantı sunacaktır.
 
 ---
+🙏 Teşekkürler
+Bu projenin fikir aşamasından geliştirilme sürecine kadar benden değerli desteklerini, rehberliğini ve vizyonunu esirgemeyen mentorum Sayın Nurettin Şenyer'e sonsuz teşekkürlerimi sunarım.
 
-> **Geliştirici Notu:** Bu proje, yazılım mühendisliği mobil uygulama geliştirme pratikleri kapsamında özenle hazırlanmıştır.
+> **Halide Ceyda Sarıçelik** 
